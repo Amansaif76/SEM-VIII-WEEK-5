@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome Page</title>
+</head>
+<body>
+    <h1 id="greeting">Welcome</h1>
+
+    <script>
+        // Get the name from the URL parameters
+        const urlParams = new URLSearchParams(window.location.search);
+        const userName = urlParams.get('user');
+        
+        if (userName) {
+            document.getElementById('greeting').innerText = `Welcome, ${userName}!`;
+        }
+    </script>
+    <br>
+    <a href="name.html">Go Back</a>
+</body>
+</html>

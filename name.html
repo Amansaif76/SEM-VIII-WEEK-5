@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Greeting</title>
+</head>
+<body>
+    <h2>Enter Your Details</h2>
+    <label for="nameInput">Name:</label>
+    <input type="text" id="nameInput" value="">
+    
+    <button onclick="enterName()">Enter</button>
+    <button onclick="resetName()">Reset</button>
+
+    <script>
+        function enterName() {
+            const name = document.getElementById('nameInput').value;
+            
+            window.location.href = `welcome.html?user=${encodeURIComponent(name)}`;
+        }
+
+        function resetName() {
+            
+            document.getElementById('nameInput').value = "";
+        }
+    </script>
+</body>
+</html>
